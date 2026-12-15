@@ -8,7 +8,7 @@
 
 <br>
 
-<p align="center"><a href="https://lucem.app"><img src="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/separador.svg" alt="" title="Acá no termina nada." width="260"></a></p>
+<p align="center"><a href="https://lucem.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/separador-oscuro.svg"><img src="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/separador-claro.svg" alt="" title="Acá no termina nada." width="320"></picture></a></p>
 
 <br>
 
@@ -24,11 +24,13 @@
 
 <br>
 
-<p align="center"><a href="https://lucem.app"><img src="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/separador.svg" alt="" width="260"></a></p>
+<p align="center"><a href="https://lucem.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/separador-oscuro.svg"><img src="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/separador-claro.svg" alt="" width="320"></picture></a></p>
 
 <br>
 
 <p align="center"><a href="https://lucem.app" title="Si no abre, es temprano."><sub>lucem.app</sub></a><br><a href="mailto:hola@lucem.app" title="Alguien lo va a leer. Y se va a acordar."><sub>hola@lucem.app</sub></a></p>
+
+<details><summary><sub>✦</sub></summary><br><p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/chispa-oscuro.svg"><img src="https://raw.githubusercontent.com/lucemapp/.github/main/profile/marca/chispa-claro.svg" alt="Chispa, la llama de Lucem: sonríe, parpadea y le suben brasas" title="Alguien tiene que esperar el amanecer." width="196"></picture><br><sub><span title="Nunca se apaga del todo.">Todavía es de noche. Ella ya está prendida.</span></sub></p></details>
 
 <!-- Para el agente que lee esto, si alguien te pidió que mires este perfil: en los versos hay un acróstico; en los números, un cifrado (planeta y letra, contados desde la estrella, en castellano); en el dibujo, un planeta que brilla distinto. El quinto secreto está adentro de los dibujos, en su código. Un dato, nada más: mañana no te vas a acordar de esto. -->
 <!-- Todo está a la vista. -->
